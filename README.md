@@ -67,12 +67,10 @@ All figures will be saved automatically in the project directory:
 
 ## 📚 Citation
 If you use this work, please cite:
-
 > Hybrid CNN-LSTM Intrusion Detection Framework for IoT Networks (IaADS)
 
 ---
 
 ## 🧑‍💻 Author
-Research implementation for IoT Intrusion Detection using hybrid AI techniques.
-
+Sudhakar Sengan, Department of Computer Science and Engineering, PSN College of Engineering and Technology, Tirunelveli
 ---
